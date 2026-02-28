@@ -389,6 +389,12 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## 📸 Screenshots
 
+<img width="1397" height="947" alt="Screenshot from 2026-02-28 17-24-50" src="https://github.com/user-attachments/assets/9db0a921-709e-4f77-9174-b3f8373e010b" />
+<img width="1397" height="947" alt="Screenshot from 2026-02-28 17-24-38" src="https://github.com/user-attachments/assets/e51bce4c-7f4b-488b-a124-e7abe27b821e" />
+<img width="1397" height="947" alt="Screenshot from 2026-02-28 17-24-34" src="https://github.com/user-attachments/assets/fc67c2a4-32e4-4147-b5f7-a2e1600234f6" />
+<img width="1397" height="947" alt="Screenshot from 2026-02-28 17-24-13" src="https://github.com/user-attachments/assets/06bb38a2-24eb-427e-8d78-b3fbe68c7750" />
+<img width="1397" height="947" alt="Screenshot from 2026-02-28 17-24-03" src="https://github.com/user-attachments/assets/858a3099-1eed-41ee-87ae-f02c9a1d0a1f" />
+
 ---
 
 > 💡 **To add your screenshots:** Create a `screenshots/` folder in the repo root, take screenshots from your Telegram chat, and name them as shown above.
